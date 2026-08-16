@@ -1,0 +1,10 @@
+# Core pipeline (data loading, features, graph, API)
+fastapi
+uvicorn
+pandas
+networkx
+websockets
+
+# Kafka producer + consumer
+kafka-python
+aiokafka
